@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- Yoo Tools: Round Corner -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- original sharp corner (ghost) -->
+    <path d="M8 6 L8 24 L26 24" stroke="#3a3a3a" stroke-width="1.5" stroke-dasharray="2 2"/>
+    <!-- rounded corner -->
+    <path d="M8 6 L8 16 A 8 8 0 0 0 16 24 L26 24" stroke="#2c7be5" stroke-width="2.5"/>
+  </g>
+  <!-- radius marker -->
+  <circle cx="16" cy="16" r="1.8" fill="#2c7be5"/>
+  <path d="M16 16 L8 16" stroke="#2c7be5" stroke-width="1" stroke-dasharray="1.5 1.5"/>
+</svg>

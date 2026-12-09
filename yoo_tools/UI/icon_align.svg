@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- Yoo Tools: Align to Axis (Coplanar) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- axis cross -->
+    <path d="M4 16 L28 16" stroke="#3a3a3a" stroke-width="2"/>
+    <path d="M16 4 L16 28" stroke="#3a3a3a" stroke-width="2"/>
+    <!-- active axis accent -->
+    <path d="M16 16 L28 16" stroke="#2c7be5" stroke-width="2.5"/>
+    <path d="M16 16 L16 4" stroke="#2c7be5" stroke-width="2.5"/>
+  </g>
+  <!-- anchor ring -->
+  <circle cx="23" cy="9" r="3.5" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+  <circle cx="23" cy="9" r="1.5" fill="#2c7be5"/>
+</svg>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- SketchUp-style "texture adjust" cursor: grid pattern + arrow -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Shadow: small grid square -->
+    <rect x="8" y="8" width="16" height="14" rx="1" stroke="#000000" stroke-opacity="0.45" stroke-width="3"/>
+    <path d="M8 13 L24 13" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M8 18 L24 18" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M14 8 L14 22" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M19 8 L19 22" stroke="#000000" stroke-opacity="0.45" stroke-width="2"/>
+
+    <!-- Main grid square -->
+    <rect x="8" y="8" width="16" height="14" rx="1" stroke="#ffffff" stroke-width="2"/>
+    <path d="M8 13 L24 13" stroke="#ffffff" stroke-width="1.5"/>
+    <path d="M8 18 L24 18" stroke="#ffffff" stroke-width="1.5"/>
+    <path d="M14 8 L14 22" stroke="#ffffff" stroke-width="1.5"/>
+    <path d="M19 8 L19 22" stroke="#ffffff" stroke-width="1.5"/>
+
+    <!-- Colour accent: top-left cell filled -->
+    <rect x="8.75" y="8.75" width="4.5" height="3.5" fill="#e07020" fill-opacity="0.85"/>
+
+    <!-- Arrow indicating "copy direction" -->
+    <path d="M24 25 L28 25" stroke="#000000" stroke-opacity="0.45" stroke-width="3"/>
+    <path d="M26 23 L28 25 L26 27" stroke="#000000" stroke-opacity="0.45" stroke-width="3"/>
+    <path d="M24 25 L28 25" stroke="#ffffff" stroke-width="2"/>
+    <path d="M26 23 L28 25 L26 27" stroke="#ffffff" stroke-width="2"/>
+  </g>
+
+  <!-- Hotspot marker (top-left) -->
+  <g stroke-linecap="round">
+    <path d="M3 3 L7 3" stroke="#000000" stroke-opacity="0.35" stroke-width="3"/>
+    <path d="M3 3 L3 7" stroke="#000000" stroke-opacity="0.35" stroke-width="3"/>
+    <path d="M3 3 L7 3" stroke="#ffffff" stroke-width="2"/>
+    <path d="M3 3 L3 7" stroke="#ffffff" stroke-width="2"/>
+  </g>
+</svg>

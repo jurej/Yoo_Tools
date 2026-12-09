@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- Yoo Tools: Slope Overlay -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- ground / base -->
+    <path d="M4 26 L28 26" stroke="#3a3a3a" stroke-width="2"/>
+    <!-- vertical rise -->
+    <path d="M6 26 L6 10" stroke="#3a3a3a" stroke-width="2" stroke-dasharray="2 2"/>
+    <!-- slope line -->
+    <path d="M6 10 L28 26" stroke="#2c7be5" stroke-width="2.5"/>
+    <!-- angle arc -->
+    <path d="M28 26 A 10 10 0 0 0 18 26" stroke="#2c7be5" stroke-width="1.5"/>
+  </g>
+  <circle cx="6" cy="10" r="2" fill="#2c7be5"/>
+  <circle cx="28" cy="26" r="2" fill="#2c7be5"/>
+</svg>

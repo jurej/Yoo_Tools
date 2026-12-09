@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- Yoo Tools: Draw Line at Slope -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- reference baseline -->
+    <path d="M4 26 L28 26" stroke="#3a3a3a" stroke-width="1.5" stroke-dasharray="2 2"/>
+    <!-- sloped line being drawn -->
+    <path d="M5 25 L27 8" stroke="#2c7be5" stroke-width="2.5"/>
+  </g>
+  <!-- endpoints -->
+  <circle cx="5" cy="25" r="2.5" fill="#2c7be5"/>
+  <circle cx="27" cy="8" r="2.5" fill="none" stroke="#2c7be5" stroke-width="2"/>
+</svg>
